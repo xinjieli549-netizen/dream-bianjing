@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="day">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="《梦华汴京 · 宋韵数字文旅交互平台》——昼游古都，夜宴东京。探索开封六大地标、宋韵昼夜双境与个性行程定制。"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>梦华汴京 · 宋韵数字文旅交互平台</title>
+    <script>
+      (function () {
+        try {
+          var stored = window.localStorage.getItem('dream-bianjing:theme:v1');
+          var theme = stored === 'night' || stored === 'day' ? stored : 'day';
+          document.documentElement.dataset.theme = theme;
+        } catch (_err) {
+          document.documentElement.dataset.theme = 'day';
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-BJ_arSSm.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/motion-vendor-CKglLwtp.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-vendor-uogE1xL3.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-vendor-CCfvLX0Q.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CJQrIQO_.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
